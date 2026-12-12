@@ -7,13 +7,13 @@
 
 # dsh-gongwen-flow-check
 
-Current version `0.2.15`.
+Current version `0.2.16`.
 
 **Check a receipt-and-handling register row by row — handler filled, receipt and completion dates parse and follow each other, completion falls inside the recorded deadline, statuses come from your vocabulary, document numbers are unique, and the header names the document — and get back a list of what is inconsistent, where, and what to fix.**
 
 A check plugin for DeepSeek Harness, built for office clerks and document officers: the rule pack quotes the official-document handling regulation verbatim, reports only literal differences against the cited clauses, and never decides compliance, never assigns liability, never touches your original.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

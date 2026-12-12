@@ -7,13 +7,13 @@
 
 # dsh-gongwen-flow-check
 
-当前版本 `0.2.15`。
+当前版本 `0.2.16`。
 
 **逐行核对收文登记与办理环节台账——承办人、收发文日期、办理期限、状态用词、文号唯一性与表头声明——拿回一份「哪一行、哪一栏、差什么」的清单。**
 
 面向办公室文秘与机要员的 DeepSeek Harness 检查插件：规则包逐条引用《党政机关公文处理工作条例》原文，只列台账与条款之间的字面差异，不下合规结论、不认定责任、不修改原件。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

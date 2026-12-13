@@ -7,6 +7,8 @@
 
 # dsh-gongwen-flow-check
 
+Versión actual `0.2.20`。
+
 **Comprueba fila a fila un registro de recepción y tramitación de documentos oficiales —responsable consignado, fechas de recepción y cierre legibles y en orden, cierre dentro del plazo anotado, estados según tu vocabulario, números de documento únicos y cabecera que identifica el documento— y recibe una lista de qué es incoherente, dónde y cómo corregirlo.**
 
 Un plugin de comprobación para DeepSeek Harness, pensado para secretaría y personal de oficina: el paquete de reglas cita literalmente el reglamento de tratamiento de documentos oficiales, solo señala diferencias literales frente a las cláusulas citadas, y nunca decide conformidad, nunca atribuye responsabilidad y nunca toca el original.

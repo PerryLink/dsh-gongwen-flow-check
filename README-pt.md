@@ -7,6 +7,8 @@
 
 # dsh-gongwen-flow-check
 
+Versão atual `0.2.20`。
+
 **Verifica linha a linha um registo de receção e tramitação de documentos oficiais — responsável preenchido, datas de receção e conclusão legíveis e em ordem, conclusão dentro do prazo anotado, estados conforme o seu vocabulário, números de documento únicos e cabeçalho que identifica o documento — e recebe uma lista do que está incoerente, onde e como corrigir.**
 
 Um plugin de verificação para DeepSeek Harness, feito para secretariado e pessoal de escritório: o pacote de regras cita literalmente o regulamento de tratamento de documentos oficiais, assinala apenas diferenças literais face às cláusulas citadas, e nunca decide conformidade, nunca atribui responsabilidade e nunca toca no original.

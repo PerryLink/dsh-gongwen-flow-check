@@ -4,6 +4,10 @@
 
 ## [0.2.20] - 2026-12-13
 
+### Fixed
+
+- Docs: add the missing "current version" line to the Spanish, Portuguese and Hindi READMEs (`0.2.20`, matching `package.json`).
+
 ### Changed
 
 - Docs: add the explicit "what it does not do" boundary section (five languages). No code change.

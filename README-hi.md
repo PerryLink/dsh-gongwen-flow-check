@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-en-light.webp" width="100%" alt="dsh-gongwen-flow-check हीरो: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और सीमा-टिप्पणी हैं; दाईं ओर एक प्राप्ति-और-निपटान रजिस्टर है (दस्तावेज़ संख्या, शीर्षक, प्राप्ति तिथि, प्रकार और निकाय, तथा एक निपटान पंक्ति जिसका निपटान-कर्ता खाली है, प्राप्ति, समय-सीमा और समापन तिथियों तथा स्थिति के साथ), और नीचे उससे बनी अंतर-सूची: GF-001, एक warn, पंक्ति 1 में निपटान-कर्ता खाली; GF-004, एक skipped, values कॉन्फ़िगर नहीं; गणक skipped 1, warn 1, error 0, और एक मुहर जो कहती है केवल अंतर, कोई निर्णय नहीं">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png" width="100%" alt="dsh-gongwen-flow-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में gongwen_flow_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>gongwen_flow_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में आने वाले दस्तावेज़ों के रजिस्टर का फ़ाइल पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-gongwen-flow-check
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 **राजकीय पत्रों के प्राप्ति-और-निपटान रजिस्टर की पंक्ति-दर-पंक्ति जाँच करें — निपटान-कर्ता भरा है, प्राप्ति और समापन तिथियाँ पठनीय और क्रम में हैं, समापन रजिस्टर में लिखी समय-सीमा के भीतर है, स्थितियाँ आपकी सूची से हैं, दस्तावेज़ संख्याएँ अद्वितीय हैं, और हेडर दस्तावेज़ की पहचान करता है — और पाएँ कि क्या असंगत है, कहाँ, और कैसे ठीक करें।**
 
@@ -340,7 +339,7 @@ pnpm run check:citations   # प्रत्येक नियम-उद्ध�
 node ../scripts/sync-shared.mjs dsh-gongwen-flow-check   # ../_shared से src/shared ताज़ा करें
 ```
 
-प्लगइन **डेटा-संचालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट रीडर और जाँच-इंजन देता है, और नियम-पैक प्रत्येक जाँच घोषित करता है। TypeScript छुए बिना नियम-सेट बदलने के लिए `rules/*.yaml` संपादित करें; पैक लोड के समय सत्यापित होता है, भरोसा नहीं किया जाता। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामीक रूप से बनती हैं और सुरक्षित रूप से दोबारा चलाई जा सकती हैं: hero बैनर Pillow से (zh / en × हल्का / गहरा, चार फ़ाइलें) और संरचना-आरेख हाथ से लिखा SVG (हल्का और गहरा, कमांड-सतह टोकन, नमूने के वास्तविक मान और संक्षिप्त टिप्पणियों के साथ)। पुराना एकल-रूप प्रवाह-आरेख, पुराना hero और डेमो छवियाँ बाहरी लिंक के लिए `docs/assets/` में रहती हैं; README केवल नया hero सेट और flow-v5 युग्म संदर्भित करता है।
+प्लगइन **डेटा-संचालित** है: `src/model.ts` तालिका का आकार घोषित करता है, साझा किट रीडर और जाँच-इंजन देता है, और नियम-पैक प्रत्येक जाँच घोषित करता है। TypeScript छुए बिना नियम-सेट बदलने के लिए `rules/*.yaml` संपादित करें; पैक लोड के समय सत्यापित होता है, भरोसा नहीं किया जाता। संरचना-आरेख और प्रोग्रामेटिक hero बैनर अब भी [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से बनते हैं (Pillow स्थानीयकृत hero बनाता है, हाथ से लिखा SVG संरचना-आरेख बनाता है; सुरक्षित रूप से दोबारा चलाई जा सकती हैं: `python scripts/gen-readme-assets.py`); **README का hero अब वास्तविक स्क्रीनशॉट है** — `docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png`, जिसे DSH dsh-v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया (2026-12-13)। पुराने प्रोग्रामेटिक hero बैनर, पुराना फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 ## परिवार और आभार
 

@@ -16,5 +16,51 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T12:24:15.509Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-gongwen-flow-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-h/toolview-gongwen-flow-20261213/session.v4.jsonl",
+      "tool": "gongwen_flow_check",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-h/spec-dsh-gongwen-flow-check.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-h/scripts/capture-real-h.mjs <token-url-file> fixtures-h/plan-dsh-gongwen-flow-check.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"gongwen_flow_check\"]",
+        "card_state_ok": "[data-tool=\"gongwen_flow_check\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"gongwen_flow_check\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 real tool call; the capture targets its single [data-tool=\"gongwen_flow_check\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"gongwen_flow_check\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-gongwen-flow-check 检查结果\"",
+        "card innerText contains \"- 检查对象：/mnt/d/Projects/dsh/plugins/dsh-gongwen-flow-check/samples/quickstart/input/GF-001-unsafe.json\"",
+        "card innerText contains \"# dsh-gongwen-flow-check 检查结果\"",
+        "card innerText contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+        "card innerText contains \"## 差异明细\"",
+        "card innerText contains \"### warn（1 条）\"",
+        "card innerText contains \"`GF-001` [第1行 · 字段 handler] 第 1 行「handler」为空\"",
+        "card innerText contains \"建议核对：补填承办人；本条只核对是否填写，不判断办理是否及时\"",
+        "card innerText contains \"`GF-004`：规则库未配置 values\"",
+        "zero page errors; viewport 1440x900; PNG 104,419 B <= 400 KB"
+      ],
+      "image_sha256": "644719d293cf8c3354badbffe090153860601a0b60761237dc38e26efd93b51d",
+      "image_bytes": 104419,
+      "alt": "dsh-gongwen-flow-check real tool-result card: the gongwen_flow_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+      "caption": "Real screenshot: the DSH dsh-v0.3.0-rc.1 Web UI rendering the gongwen_flow_check tool result from a fixture session built with the tool's real output (1 warn, 1 check skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png"
 }

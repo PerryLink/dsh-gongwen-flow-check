@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-zh-light.webp" width="100%" alt="dsh-gongwen-flow-check 配图：左列是插件名、两行价值句与「只列差异、不下结论」的副标；右侧是一份收文登记台账——文号、标题、收文日期、文种机关，加上一行「承办」办理环节：承办人一栏为空，收文 2026-03-02、办理期限 2026-03-12、办结 2026-03-10、状态 已办结；下方是它产出的差异清单：GF-001 一条 warn（第 1 行 handler 为空）、GF-004 一条 skipped（values 未配置），计数 skipped 1、warn 1、error 0，并盖着「只列差异 / 不下结论」的印章">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png" width="100%" alt="dsh-gongwen-flow-check 真实工具结果卡片：DeepSeek Harness Web UI 中 gongwen_flow_check 工具调用展开后的输入参数与输出核对报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>gongwen_flow_check</code> 工具结果的真实渲染——输入为收文登记材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-gongwen-flow-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **逐行核对收文登记与办理环节台账——承办人、收发文日期、办理期限、状态用词、文号唯一性与表头声明——拿回一份「哪一行、哪一栏、差什么」的清单。**
 
@@ -319,7 +318,7 @@ pnpm run check:citations   # 逐段核对规则引文与 rules/evidence/
 node ../scripts/sync-shared.mjs dsh-gongwen-flow-check   # 从 ../_shared 刷新 src/shared
 ```
 
-插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享件提供读取器与检查引擎，规则包声明每一项检查。改 `rules/*.yaml` 即切换规则集，无需动 TypeScript；规则包在加载期校验，而非被信任。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成，可重复执行：hero 横幅用 Pillow（zh / en × 深浅共四张），结构图是手写 SVG（深浅双版，图内以命令面 token、真实样例值与简短说明标注）。旧单版流程图、旧 hero 与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的 hero 与 flow-v5 图。
+插件是**数据驱动**的：`src/model.ts` 声明表格形状，共享件提供读取器与检查引擎，规则包声明每一项检查。改 `rules/*.yaml` 即切换规则集，无需动 TypeScript；规则包在加载期校验，而非被信任。结构图与程序化 hero 横幅仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 生成（可重复执行：`python scripts/gen-readme-assets.py`）；**README 的 hero 已换成真实截图** `docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH dsh-v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）。程序生成的旧 hero 横幅、旧流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 ## 家族与致谢
 

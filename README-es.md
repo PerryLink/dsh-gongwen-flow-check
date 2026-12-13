@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-hero-en-light.webp" width="100%" alt="dsh-gongwen-flow-check, portada: la columna izquierda lleva el nombre del plugin, dos líneas de valor y la nota de límites; a la derecha hay un registro de recepción y tramitación (número de documento, título, fecha de recepción, tipo y organismo, más una fila de tramitación cuyo responsable está vacío, con fechas de recepción, plazo y cierre, y un estado) y, debajo, la lista de diferencias que produce: GF-001, un aviso warn, fila 1 sin responsable; GF-004, un skipped, values sin configurar; contadores skipped 1, warn 1, error 0, con un sello que dice solo diferencias, nunca un veredicto">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-gongwen-flow-check: la llamada gongwen_flow_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>gongwen_flow_check</code> — la ruta del registro de entrada de documentos como entrada y el informe Markdown real de la herramienta como salida. La sesión es un fixture construido a partir de la salida real y cargado por el host, no un mockup.</sub>
 
 # dsh-gongwen-flow-check
 
-Versión actual `0.2.20`。
+Versión actual `0.2.21`。
 
 **Comprueba fila a fila un registro de recepción y tramitación de documentos oficiales —responsable consignado, fechas de recepción y cierre legibles y en orden, cierre dentro del plazo anotado, estados según tu vocabulario, números de documento únicos y cabecera que identifica el documento— y recibe una lista de qué es incoherente, dónde y cómo corregirlo.**
 
@@ -341,7 +340,7 @@ pnpm run check:citations   # contrasta cada cita de regla con rules/evidence/
 node ../scripts/sync-shared.mjs dsh-gongwen-flow-check   # refresca src/shared desde ../_shared
 ```
 
-El plugin es **dirigido por datos**: `src/model.ts` declara la forma de la tabla, el kit compartido aporta el lector y el motor de comprobación, y el paquete de reglas declara cada comprobación. Edita `rules/*.yaml` para cambiar el conjunto de reglas sin tocar TypeScript; el paquete se valida al cargar, no se confía en él. Las imágenes del README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) y pueden reejecutarse sin riesgo: las portadas con Pillow (zh / en × claro / oscuro, cuatro archivos) y el diagrama de estructura como SVG escrito a mano (claro y oscuro, con tokens de la superficie de comandos, valores reales del ejemplo y anotaciones breves). El antiguo diagrama de flujo, la portada anterior y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos; el README solo referencia el nuevo conjunto de portadas y el par flow-v5.
+El plugin es **dirigido por datos**: `src/model.ts` declara la forma de la tabla, el kit compartido aporta el lector y el motor de comprobación, y el paquete de reglas declara cada comprobación. Edita `rules/*.yaml` para cambiar el conjunto de reglas sin tocar TypeScript; el paquete se valida al cargar, no se confía en él. El diagrama de estructura y los banners hero programáticos se siguen generando con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow dibuja el banner hero localizado, un SVG escrito a mano dibuja el diagrama de estructura; se pueden reejecutar sin riesgo: `python scripts/gen-readme-assets.py`); el **hero del README es ahora una captura real**, `docs/assets/dsh-gongwen-flow-check-tool-card-2026-12-13.png`, tomada con Playwright después de que la interfaz web de DSH dsh-v0.3.0-rc.1 renderizara una sesión fixture con la salida real de la herramienta creada por la tubería de `00-live/fleet-2026-12-13/assets/toolview-capture/` en un `DSH_HOME` aislado (2026-12-13). Los banners hero generados antiguos, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 ## Familia y agradecimientos
 

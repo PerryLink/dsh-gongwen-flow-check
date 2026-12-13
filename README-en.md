@@ -7,7 +7,7 @@
 
 # dsh-gongwen-flow-check
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Check a receipt-and-handling register row by row — handler filled, receipt and completion dates parse and follow each other, completion falls inside the recorded deadline, statuses come from your vocabulary, document numbers are unique, and the header names the document — and get back a list of what is inconsistent, where, and what to fix.**
 
@@ -120,9 +120,9 @@ register (header · handling rows) ──gongwen_flow_check──▶ rule pack G
 
 ### Examples
 
-![dsh-gongwen-flow-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
+![dsh-gongwen-flow-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 These are the plugin's real entry points; install once, then call one.
 

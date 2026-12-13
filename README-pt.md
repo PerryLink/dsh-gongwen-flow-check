@@ -42,12 +42,12 @@ dsh plugin --profile <name> add dsh-gongwen-flow-check
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-flow-v5-dark.svg">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-gongwen-flow-check: um registo de receção e tramitação (7 campos de cabeçalho e 8 colunas de linha, aliases normalizados, é exigida pelo menos uma coluna de fase, estado ou responsável) alimenta seis regras através de um barramento só de leitura. A barra acima das portas fixa o teto de gravidade: o pacote não tem base direct, pelo que error nunca é emitido; as regras baseadas em princípios ficam limitadas a warn (quatro) e as de configuração institucional a info (duas). Na execução real da amostra, GF-001 dispara (linha 1 sem responsável, warn), GF-004 não pode correr porque values não está configurado e declara-se em skipped, e GF-002, GF-003, GF-005 e GF-006 correram sem achados e não entram em nenhuma lista; as três bandejas convergem num relatório (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 1, markdown + reportJson). O relatório apenas lista diferenças, o veredicto fica com o revisor e o original nunca é modificado">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-gongwen-flow-check: um registo de receção e tramitação (7 campos de cabeçalho e 8 colunas de linha, aliases normalizados, é exigida pelo menos uma coluna de fase, estado ou responsável) alimenta seis regras através de um barramento só de leitura. A barra acima das portas fixa o teto de gravidade: o pacote não tem base direct, pelo que error nunca é emitido; as regras baseadas em princípios ficam limitadas a warn (quatro) e as de configuração institucional a info (duas). Na mockup ilustrativo (saída real renderizada) da amostra, GF-001 dispara (linha 1 sem responsável, warn), GF-004 não pode correr porque values não está configurado e declara-se em skipped, e GF-002, GF-003, GF-005 e GF-006 correram sem achados e não entram em nenhuma lista; as três bandejas convergem num relatório (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 1, markdown + reportJson). O relatório apenas lista diferenças, o veredicto fica com o revisor e o original nunca é modificado">
 </picture>
 
-![dsh-gongwen-flow-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
+![dsh-gongwen-flow-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 

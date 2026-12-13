@@ -45,9 +45,9 @@ dsh plugin --profile <name> add dsh-gongwen-flow-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-flow-v5-light.svg" width="100%" alt="dsh-gongwen-flow-check संरचना: एक प्राप्ति-और-निपटान रजिस्टर (7 हेडर फ़ील्ड और 8 पंक्ति-कॉलम, उपनाम सामान्यीकृत, कम से कम एक चरण, स्थिति या निपटान-कर्ता कॉलम आवश्यक) एक केवल-पढ़ने वाले बस से छह नियमों को भेजता है। गेटों के ऊपर की पट्टी गंभीरता की सीमा दर्ज करती है: पैक में direct आधार नहीं है, इसलिए error कभी नहीं निकलता; सिद्धांत-आधारित नियम warn तक सीमित हैं (चार) और संस्थागत कॉन्फ़िगरेशन वाले info तक (दो)। साथ दिए नमूने के वास्तविक रन में GF-001 लगता है (पंक्ति 1 में निपटान-कर्ता खाली, warn), GF-004 values सेट न होने के कारण नहीं चलता और skipped में खुद को दर्ज करता है, और GF-002, GF-003, GF-005, GF-006 बिना किसी अंतर के चले और किसी सूची में नहीं आते; तीनों ट्रे एक रिपोर्ट में मिलते हैं (error 0 / warn 1 / info 0, issueCount 1 / skippedCount 1, markdown + reportJson)। रिपोर्ट केवल अंतर बताती है, निर्णय समीक्षक के पास रहता है, और मूल कभी संशोधित नहीं होता">
 </picture>
 
-![dsh-gongwen-flow-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
+![dsh-gongwen-flow-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-gongwen-flow-check/main/docs/assets/dsh-gongwen-flow-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

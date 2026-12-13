@@ -291,6 +291,14 @@ Los datos de las reglas viven en `rules/gongwen-flow-check.yaml`, separados del 
 
 La cabecera del paquete declara la disciplina de citas; el `note` de cada regla explica su base y las conclusiones que deliberadamente no extrae; `rules/evidence/` guarda el registro de verificación de cláusulas; y `pnpm run check:citations` compara cada segmento de `excerpt` con esa evidencia (actualmente 10 segmentos comprobados, 0 no rastreables, base 0). El `note` de `GF-003` deja constancia aparte de que el reglamento entrega la duración del plazo al documento recibido y a la institución, y de que el plugin no codifica ningún número de días.
 
+## Lo que no hace
+
+- **No emite un dictamen de cumplimiento, legal ni de auditoría.** El informe solo enumera las discrepancias que puede señalar línea por línea dentro del material, con su fundamento. No decide si la tramitación está fuera de plazo, si procede un recordatorio ni quién es responsable. La conclusión no la da el plugin: queda para quien revisa.
+- **No accede a la red, no invoca modelos ni sube materiales.** Toda la comprobación se ejecuta localmente con el paquete de reglas incluido y no lee nada más allá de la entrada que le indiques.
+- **No modifica el material original.** La entrada se trata como de solo lectura: no escribe de vuelta, no renombra, no borra y no altera ninguna columna de tu tabla original.
+- **Solo cubre las cláusulas declaradas y los criterios configurados.** Lo que el paquete de reglas no declara queda fuera; si falta la configuración o los campos, o la regla está desactivada, el punto va a `skipped` con el motivo indicado en lugar de darse por bueno.
+- **Solo acepta libros en JSON o YAML.** No interpreta hojas de Excel, PDF ni imágenes escaneadas y no hace OCR: convierte antes ese material a JSON o YAML.
+
 ## Compatibilidad
 
 | Superficie | Estado |

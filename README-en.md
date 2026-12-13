@@ -7,7 +7,7 @@
 
 # dsh-gongwen-flow-check
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **Check a receipt-and-handling register row by row — handler filled, receipt and completion dates parse and follow each other, completion falls inside the recorded deadline, statuses come from your vocabulary, document numbers are unique, and the header names the document — and get back a list of what is inconsistent, where, and what to fix.**
 
@@ -276,6 +276,14 @@ Column names are matched case-insensitively and ignoring spaces, underscores and
 Rule data lives in `rules/gongwen-flow-check.yaml`, separate from the code. Every rule carries a document, a document number, a clause in the source's own numbering, a verbatim excerpt and the URL it was read from. The loader enforces that an excerpt is a real quotation of at least eight characters, and that a check resting on a general principle (`kind: derived-from-principle`, capped at `warn`) or on local policy (`kind: institutional-configuration`, capped at `info`) can **never** be declared `error`. A rule pack that over-claims fails at load instead of producing a report that looks more confident than its evidence.
 
 The pack header states the citation discipline; each rule's `note` explains its basis and the conclusions it deliberately does not draw; `rules/evidence/` keeps the clause-verification record; and `pnpm run check:citations` compares every `excerpt` segment against that evidence (currently 10 segments checked, 0 untraceable, baseline 0). The `note` on `GF-003` records separately that the regulation leaves the length of the deadline to the incoming document and the institution, and that the plugin hard-codes no number of days.
+
+## What it does not do
+
+- **It does not issue a compliance, legal, or audit verdict.** The report lists only the discrepancies it can point to line by line inside the material, with their stated basis. It does not decide whether handling is overdue, whether a reminder should be issued, or who is responsible. The conclusion stays with the reviewer.
+- **It does not use the network, call a model, or upload material.** All checking runs locally against the bundled rule pack, and it reads nothing beyond the input you point it at.
+- **It does not modify the source material.** Input is treated as read-only: no writing back, no renaming, no deletion, and no edit to any column of your original table.
+- **It covers only declared clauses and configured thresholds.** Anything the rule pack does not state is out of scope; a rule whose configuration is missing, whose fields are missing, or that is disabled goes into `skipped` with a stated reason instead of being treated as a pass.
+- **It accepts JSON or YAML ledgers only.** It does not parse Excel workbooks, PDFs, or scanned images, and it does no OCR — convert such material to JSON or YAML first.
 
 ## Compatibility
 

@@ -6,7 +6,7 @@
 
 # dsh-gongwen-flow-check
 
-Versión actual `0.2.21`。
+Versión actual `0.2.22`。
 
 **Comprueba fila a fila un registro de recepción y tramitación de documentos oficiales —responsable consignado, fechas de recepción y cierre legibles y en orden, cierre dentro del plazo anotado, estados según tu vocabulario, números de documento únicos y cabecera que identifica el documento— y recibe una lista de qué es incoherente, dónde y cómo corregirlo.**
 

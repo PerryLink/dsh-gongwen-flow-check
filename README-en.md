@@ -6,7 +6,7 @@
 
 # dsh-gongwen-flow-check
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Check a receipt-and-handling register row by row — handler filled, receipt and completion dates parse and follow each other, completion falls inside the recorded deadline, statuses come from your vocabulary, document numbers are unique, and the header names the document — and get back a list of what is inconsistent, where, and what to fix.**
 

@@ -161,6 +161,8 @@ Output:
 | The same document number appears twice in the register. | `GF-005` requires `docNo` to be unique in the register; whitespace is ignored when comparing. A hit usually means a duplicate registration or a mis-copied number, and needs a human to confirm: a repeated `docNo` leaves the reader unable to tell one document registered twice from two different documents carrying one number. |
 | The register itself never declares the document title and receipt date. | `GF-006` requires the header to declare both `title` and `receivedAt` at the top level, and reports the header when either is missing. It checks only that the two are declared, not whether the title is in the correct form, and not whether the handling records really belong to that document. |
 
+- **Reports include parser warnings** — the tool output also carries a `warnings` field (in both the ReportView and `reportJson`) collecting non-fatal notes from reading the material (unknown columns, unparseable timestamps, missing fields, and so on); it is an empty array when there are none.
+
 ## Configuration
 
 Every tunable lives in the Schemastery schema in `src/config.ts`, so it can be changed from `cordis.yml` without editing code; per-rule thresholds live in the rule pack under `rules/`. The five keys below are the complete list; rule-level parameters follow.
@@ -288,7 +290,7 @@ The pack header states the citation discipline; each rule's `note` explains its 
 
 | Surface | Status |
 |---|---|
-| Harness | Peer range `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verified to accept both `0.2.0-rc.2` and `0.2.1-rc.2`. `engines.dsh` is declared as `>=0.2.1-0 <0.3.0` and is enforced by the host since 0.2.1 |
+| Harness | Peer range `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verified to accept both `0.2.0-rc.2` and `0.2.1-rc.2`. `engines.dsh` is declared as `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` and is enforced by the host since 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Platforms | All (plain ESM; no native code, no network, no model call) |
 | Tool mode | Works in `native` and `ptc`; for a full year of registers use `ptc` |

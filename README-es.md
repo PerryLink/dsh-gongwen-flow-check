@@ -161,6 +161,8 @@ Salida:
 | El mismo número de documento aparece dos veces en el registro. | `GF-005` exige que `docNo` sea único en el registro; al comparar se ignoran los espacios en blanco. Un aviso suele significar un registro duplicado o un número mal copiado, y requiere confirmación humana: repetir el `docNo` impide saber si es un documento registrado dos veces o dos documentos distintos con un solo número. |
 | El propio registro no declara el título del documento ni la fecha de recepción. | `GF-006` exige que la cabecera declare `title` y `receivedAt` en el nivel superior y señala la cabecera cuando falta alguno. Comprueba solo que ambos estén declarados, no si el título tiene la forma correcta ni si las anotaciones de tramitación corresponden de verdad a ese documento. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Configuración
 
 Todos los parámetros ajustables viven en el esquema Schemastery de `src/config.ts`, por lo que se cambian desde `cordis.yml` sin tocar el código; los umbrales por regla están en el paquete de reglas bajo `rules/`. Las cinco claves de la tabla son la lista completa; los parámetros por regla vienen después.
@@ -304,7 +306,7 @@ La cabecera del paquete declara la disciplina de citas; el `note` de cada regla 
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un año entero de registros usa `ptc` |

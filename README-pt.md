@@ -161,6 +161,8 @@ Saída:
 | O mesmo número de documento aparece duas vezes no registo. | `GF-005` exige que `docNo` seja único no registo; ao comparar ignoram-se os espaços em branco. Um aviso costuma significar registo duplicado ou número mal copiado, e exige confirmação humana: repetir o `docNo` impede saber se é um documento registado duas vezes ou dois documentos distintos com um só número. |
 | O próprio registo não declara o título do documento nem a data de receção. | `GF-006` exige que o cabeçalho declare `title` e `receivedAt` ao nível superior e assinala o cabeçalho quando falta algum. Verifica apenas se ambos estão declarados, não se o título tem a forma correta nem se as anotações de tramitação correspondem de facto a esse documento. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os parâmetros ajustáveis vivem no esquema Schemastery de `src/config.ts`, pelo que se alteram a partir de `cordis.yml` sem tocar no código; os limites por regra estão no pacote de regras sob `rules/`. As cinco chaves da tabela são a lista completa; os parâmetros por regra vêm depois.
@@ -304,7 +306,7 @@ O cabeçalho do pacote declara a disciplina de citações; o `note` de cada regr
 
 | Superfície | Estado |
 |---|---|
-| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceitar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host aplica-o desde 0.2.1 |
+| Harness | Intervalo de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceitar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host aplica-o desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um ano inteiro de registos usa `ptc` |

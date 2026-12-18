@@ -6,18 +6,18 @@
 
 # dsh-gongwen-flow-check
 
-वर्तमान संस्करण `0.2.22`।
+वर्तमान संस्करण `0.2.23`।
 
 **राजकीय पत्रों के प्राप्ति-और-निपटान रजिस्टर की पंक्ति-दर-पंक्ति जाँच करें — निपटान-कर्ता भरा है, प्राप्ति और समापन तिथियाँ पठनीय और क्रम में हैं, समापन रजिस्टर में लिखी समय-सीमा के भीतर है, स्थितियाँ आपकी सूची से हैं, दस्तावेज़ संख्याएँ अद्वितीय हैं, और हेडर दस्तावेज़ की पहचान करता है — और पाएँ कि क्या असंगत है, कहाँ, और कैसे ठीक करें।**
 
 DeepSeek Harness के लिए जाँच प्लगइन, कार्यालय लिपिकों और पत्र-अधिकारियों के लिए बना: नियम-पैक राजकीय पत्र-प्रबंधन विनियम का शब्दशः उद्धरण देता है, उद्धृत धाराओं के सामने केवल शाब्दिक अंतर बताता है, और न अनुपालन तय करता है, न उत्तरदायित्व, न ही मूल दस्तावेज़ को छूता है।
 
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#संगतता)
 [![npm](https://img.shields.io/npm/v/dsh-gongwen-flow-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-gongwen-flow-check)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-gongwen-flow-check/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-gongwen-flow-check/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#संगतता)

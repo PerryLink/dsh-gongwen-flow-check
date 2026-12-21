@@ -6,7 +6,7 @@
 
 # dsh-gongwen-flow-check
 
-Versão atual `0.2.24`。
+Versão atual `0.2.25`。
 
 **Verifica linha a linha um registo de receção e tramitação de documentos oficiais — responsável preenchido, datas de receção e conclusão legíveis e em ordem, conclusão dentro do prazo anotado, estados conforme o seu vocabulário, números de documento únicos e cabeçalho que identifica o documento — e recebe uma lista do que está incoerente, onde e como corrigir.**
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-gongwen-flow-check",
-  "version": "0.2.25",
+  "version": "0.2.26",
   "description": "公文流转与办理时限核对插件：按承办人、收办日期先后、办理期限、状态口径与文号唯一性核对台账齐备并定位差异。",
   "type": "module",
   "main": "lib/index.mjs",

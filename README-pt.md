@@ -5,7 +5,7 @@
 [中文](README.md) | [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Plugin local offline somente leitura
+DeepSeek Harness `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Plugin local offline somente leitura
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -102,7 +102,7 @@ Consulte [docs/configuration.md](docs/configuration.md) para opções por regra 
 
 ## Compatibilidade
 
-- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.4.0-0`
+- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.5.0-0`
 - **Node.js**: `>=24.9.0 <25` (ESM puro)
 - **Norma de referência**: *Regulamento de Processamento de Documentos Oficiais dos Órgãos do Partido e do Governo* (Zhongbanfa [2012] nº 14)
 

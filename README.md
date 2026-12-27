@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 轴1 执行隔离：Plugin Local-Only（插件零外联） · 轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（非 `E2E-Airgapped` 自证，取决于宿主机模型端点）
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 轴1 执行隔离：Plugin Local-Only（插件零外联） · 轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（非 `E2E-Airgapped` 自证，取决于宿主机模型端点）
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -60,6 +60,11 @@ node samples/quickstart/run.mjs
 请用 gongwen_flow_check 核对 samples/quickstart/input/GF-001-unsafe.json 这份收文登记台账。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **6 条收文办理台账规则（`GF-001`–`GF-006`）**：覆盖承办人必填、收文与办结日期先后成立（同一天视为不晚于）、办结日期与台账自载 `dueAt` 比对、机构办理状态取值清单（`GF-004`）、公文文号唯一性以及表头标题与收文日期声明。
@@ -109,7 +114,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考标准**：《党政机关公文处理工作条例》（中办发〔2012〕14号，2012 年 7 月 1 日起施行）
 

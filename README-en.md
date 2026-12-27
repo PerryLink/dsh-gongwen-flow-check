@@ -5,7 +5,7 @@
 [中文](README.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline local read-only plugin
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Offline local read-only plugin
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -110,7 +110,7 @@ See [docs/configuration.md](docs/configuration.md) for rule-level options (`fiel
 ## Compatibility
 
 - **DeepSeek Harness**: `>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**: `>=24.9.0 <25` (pure ESM)
+- **Node.js**: `>=24.9.0 <25 || >=26.13.1` (pure ESM)
 - **Reference Standard**: *Regulations on Official Document Processing of Party and Government Organs* (Zhongbanfa [2012] No. 14)
 
 ## Extensions & Advanced Usage
